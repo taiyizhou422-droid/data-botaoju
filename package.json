@@ -1,0 +1,12 @@
+﻿{
+  "name": "data-botaoju",
+  "version": "2.0.0",
+  "description": "得壹数科 · 现实商业问题的数据化解决者 · 商业空间决策平台",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.127.1"
+  }
+}
